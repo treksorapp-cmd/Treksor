@@ -421,3 +421,54 @@ body::after{background:radial-gradient(ellipse 42% 40% at 85% 15%,#182c4740,tran
 .site-footer{flex-wrap:wrap;gap:12px}
 }
 @media(prefers-reduced-motion:reduce){body::before{animation:none}*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+/* COMMUNITY V4 — one focused feed, not a landing page inside a forum */
+.community-simple{max-width:1120px;padding:0 20px;margin:0 auto}
+.community-simple .community-intro{display:block;padding:44px 0 25px;background:none}
+.community-simple .community-intro h1{font-size:clamp(34px,5vw,57px);line-height:1.13;letter-spacing:-.055em;margin:10px 0 12px}
+.community-simple .community-intro>div>p:not(.eyebrow){max-width:610px;font-size:15px;line-height:1.6;margin-bottom:0;color:#aeb7c4}
+.community-simple .forum-shell{display:block;padding:0;border:0;margin:0}
+.community-simple .forum-main{background:#0b121d;border:1px solid #293747;border-radius:22px;padding:26px;box-shadow:0 16px 50px #00000022}
+.community-simple .forum-toolbar{display:flex;align-items:center;flex-direction:row;justify-content:space-between;gap:15px}
+.community-simple .forum-toolbar h2{font-size:clamp(25px,3vw,34px);margin:3px 0 0}
+.community-simple .forum-toolbar .button{width:auto;white-space:nowrap}
+.community-simple .forum-filters{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.community-simple .forum-filters label{background:#111b29;border:1px solid #304052;border-radius:14px;padding:12px 15px}
+.community-simple .forum-filters label>span{color:#d9ba7a}
+.community-simple .community-filter-line{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:13px}
+.community-simple .mobile-categories{display:flex!important;flex:1;overflow-x:auto;gap:7px;min-width:0;padding:0 0 5px;scrollbar-width:thin}
+.community-simple .mobile-categories button{white-space:nowrap;border:1px solid #344154;background:#121d2c;color:#bfc7d0;border-radius:999px;padding:9px 14px;font-size:12px;line-height:1.2}
+.community-simple .mobile-categories button.active{background:#d9ba7a;color:#0a1019;border-color:#d9ba7a}
+.community-simple .clear-search-button{flex-shrink:0;margin:0;padding:9px 4px;color:#d9ba7a}
+.community-simple .feed-header{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.community-simple .feed-controls{display:flex;align-items:center;gap:13px}
+.community-simple .feed-controls select{border:1px solid #344154;border-radius:10px;background:#121d2c;color:#e3e7ed;padding:8px 10px;font-size:12px;max-width:135px}
+.community-simple .discussion-row{margin-top:9px;border-radius:16px;background:#0f1926;border:1px solid #2a394b;grid-template-columns:36px minmax(0,1fr);padding:18px;gap:14px}
+.community-simple .discussion-title{font-size:clamp(16px,2vw,19px);letter-spacing:-.03em}
+.community-simple .discussion-excerpt{font-size:13px;line-height:1.55}
+.community-simple .forum-bottom{padding-top:22px}
+.community-simple .join-band{margin:22px 0 65px;padding:26px 30px;border-radius:20px;display:flex;align-items:center;justify-content:space-between;gap:25px;background:linear-gradient(120deg,#142238,#0b121d)}
+.community-simple .join-band h2{font-size:clamp(24px,3vw,35px);letter-spacing:-.045em;margin:6px 0}
+.community-simple .join-band p:not(.eyebrow){font-size:13px;line-height:1.6;margin:0;color:#b7c1cf}
+.community-simple .join-band .button{white-space:nowrap;flex-shrink:0}
+@media(max-width:700px){
+.community-simple{padding:0 14px}
+.community-simple .community-intro{padding:29px 4px 20px}
+.community-simple .community-intro h1{font-size:clamp(33px,8.3vw,46px)}
+.community-simple .community-intro>div>p:not(.eyebrow){font-size:13px}
+.community-simple .forum-main{padding:17px 13px;border-radius:19px}
+.community-simple .forum-toolbar{align-items:flex-start;gap:12px}
+.community-simple .forum-toolbar h2{font-size:24px}
+.community-simple .forum-toolbar .button{font-size:10px;min-height:40px;padding:10px 12px;width:auto}
+.community-simple .forum-filters{grid-template-columns:1fr;gap:8px;margin-top:16px}
+.community-simple .forum-filters .search-box{grid-column:auto}
+.community-simple .forum-filters label{padding:10px 12px}
+.community-simple .community-filter-line{margin-top:12px}
+.community-simple .feed-header{font-size:9px;letter-spacing:.06em}
+.community-simple .feed-controls{gap:7px}
+.community-simple .feed-controls select{font-size:11px;max-width:105px}
+.community-simple .discussion-row{padding:14px 11px;gap:10px}
+.community-simple .discussion-excerpt{margin:6px 0 9px}
+.community-simple .join-band{padding:23px 20px;display:block;margin-bottom:35px}
+.community-simple .join-band .button{margin-top:17px;width:100%}
+}
