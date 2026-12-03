@@ -649,3 +649,25 @@ body:has(.community-simple){background:#050910}
 .community-simple .crossroads-head h2{font-size:clamp(25px,3.1vw,36px)}
 .community-simple .forum-toolbar h2{font-size:clamp(27px,3.3vw,42px)}
 @media(max-width:650px){.community-simple .community-intro{padding:22px 0 18px}.community-simple .community-intro h1{font-size:35px}.community-hub-nav{gap:6px;margin-bottom:13px}.community-hub-nav .hub-tab{min-height:88px;padding:12px 10px;gap:6px;border-radius:12px}.community-hub-nav .hub-tab strong{font-size:12px}.community-hub-nav .hub-tab small{font-size:10px;line-height:1.25}.community-hub-nav .hub-tab-number{font-size:9px}.community-simple .people-discovery,.community-simple .crossroads{padding:17px 14px}.community-simple .people-heading h2{font-size:27px}}
+
+/* COMMUNITY HUB V3 — refined editorial hierarchy and quieter navigation */
+.community-simple .community-intro{padding-bottom:19px}
+.community-simple .community-intro h1{max-width:860px}
+.community-hub-nav{gap:10px;margin-bottom:22px}
+.community-hub-nav .hub-tab{position:relative;min-height:104px;padding:17px 20px 19px;background:#090f17;border-color:#25303b;border-radius:13px;gap:7px}
+.community-hub-nav .hub-tab.active{background:#101923;border-color:#71644d}
+.community-hub-nav .hub-tab.active:after{content:"";position:absolute;bottom:0;left:18px;right:18px;height:2px;background:#d9ba7a;border-radius:2px}
+.community-hub-nav .hub-tab strong{font-size:17px}
+.community-hub-nav .hub-tab small{font-size:11px}
+.community-hub-nav .hub-tab-number{font-size:9px;letter-spacing:.12em}
+.community-simple .people-discovery,.community-simple .crossroads{background:#090f17;border-color:#222d38;box-shadow:none}
+.community-simple .people-heading h2,.community-simple .crossroads-head h2{letter-spacing:-.045em}
+.community-simple .people-search label{background:#050910;border-color:#27313d}
+.community-simple .people-search button{transition:filter .18s}
+.community-simple .people-search button:hover{filter:brightness(1.08)}
+.community-simple .crossroads-head{margin-bottom:15px}
+.community-simple .crossroads-question{border-color:#24303b}
+.community-simple .crossroads-choice{background:#0b131e}
+.community-simple .crossroads-choice:hover{background:#131e2b}
+.community-simple .crossroads-status{margin-top:11px}
+@media(max-width:650px){.community-hub-nav{gap:6px;margin-bottom:15px}.community-hub-nav .hub-tab{min-height:88px;padding:12px 9px 15px;gap:6px}.community-hub-nav .hub-tab strong{font-size:12px}.community-hub-nav .hub-tab small{font-size:9px}.community-hub-nav .hub-tab-number{font-size:8px;letter-spacing:.04em}.community-hub-nav .hub-tab.active:after{left:9px;right:9px}.community-simple .community-intro h1{font-size:32px}}
