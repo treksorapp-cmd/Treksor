@@ -628,3 +628,24 @@ body:has(.community-simple){background:#050910}
 .people-optin{display:flex!important;align-items:center;flex-direction:row!important;gap:10px;font-size:12px;line-height:1.5}
 .people-optin input{width:18px!important;height:18px;accent-color:#d9ba7a;flex-shrink:0}
 @media(max-width:750px){.people-discovery{padding:20px 16px;border-radius:17px}.people-heading{align-items:start;flex-direction:column;gap:16px}.people-heading h2{font-size:32px}.people-heading .button{width:100%;justify-content:center}.people-results{grid-template-columns:1fr}.people-search{flex-direction:column}.people-search button{min-height:45px}.people-result-head{font-size:9px}}
+
+/* COMMUNITY HUB V2 — one task per screen, Home-aligned dark minimalism */
+.community-simple [data-hub-panel][hidden]{display:none!important}
+.community-simple .community-intro{padding:27px 2px 24px}
+.community-simple .community-intro h1{font-size:clamp(33px,4.8vw,54px);line-height:1.1}
+.community-simple .community-intro>div>p:not(.eyebrow){font-size:14px;max-width:610px}
+.community-hub-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:0 0 18px;scroll-margin-top:16px}
+.community-hub-nav .hub-tab{display:flex;flex-direction:column;align-items:flex-start;gap:7px;text-align:left;min-height:111px;padding:19px 20px;border:1px solid #25303d;border-radius:15px;background:#0b111a;color:#f7f8fa;transition:background .2s,border-color .2s}
+.community-hub-nav .hub-tab:hover{background:#111a26;border-color:#5c6065}
+.community-hub-nav .hub-tab.active{background:#121b28;border-color:#d9ba7a}
+.community-hub-nav .hub-tab-number{color:#d9ba7a;font-size:10px;letter-spacing:.15em;font-weight:800}
+.community-hub-nav .hub-tab strong{font-size:16px;letter-spacing:-.025em;line-height:1.2}
+.community-hub-nav .hub-tab small{color:#aeb7c4;font-size:11px;line-height:1.2}
+.community-simple .people-discovery,.community-simple .crossroads{padding:clamp(20px,3vw,30px);border-color:#242e3a;border-radius:18px;margin-bottom:24px}
+.community-simple .people-heading{margin-bottom:20px}
+.community-simple .people-heading h2{font-size:clamp(25px,3.1vw,36px);margin:9px 0}
+.community-simple .people-heading p:not(.eyebrow){font-size:13px}
+.community-simple .people-result-head{margin-top:20px}
+.community-simple .crossroads-head h2{font-size:clamp(25px,3.1vw,36px)}
+.community-simple .forum-toolbar h2{font-size:clamp(27px,3.3vw,42px)}
+@media(max-width:650px){.community-simple .community-intro{padding:22px 0 18px}.community-simple .community-intro h1{font-size:35px}.community-hub-nav{gap:6px;margin-bottom:13px}.community-hub-nav .hub-tab{min-height:88px;padding:12px 10px;gap:6px;border-radius:12px}.community-hub-nav .hub-tab strong{font-size:12px}.community-hub-nav .hub-tab small{font-size:10px;line-height:1.25}.community-hub-nav .hub-tab-number{font-size:9px}.community-simple .people-discovery,.community-simple .crossroads{padding:17px 14px}.community-simple .people-heading h2{font-size:27px}}
