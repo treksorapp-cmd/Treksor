@@ -516,3 +516,33 @@ body::after{background:radial-gradient(ellipse 42% 40% at 85% 15%,#182c4740,tran
 .community-simple .discussion-support.active>span{color:#0b121d}
 .community-simple .discussion-chevron,.community-simple .discussion-vote{display:none}
 @media(max-width:700px){.community-simple .discussion-list{gap:10px}.community-simple .discussion-row{padding:18px 16px;border-radius:17px}.community-simple .discussion-meta{font-size:9px;gap:6px;margin-bottom:10px}.community-simple .discussion-title{font-size:18px;line-height:1.4}.community-simple .discussion-excerpt{font-size:12px;margin:8px 0 15px}.community-simple .discussion-card-footer{padding-top:13px}.community-simple .discussion-read{font-size:10px}.community-simple .discussion-support{padding:8px 10px;font-size:9px}}
+
+/* THE CROSSROADS — featured editorial debate, responsive navy/gold */
+.crossroads{margin:0 0 28px;border:1px solid #344253;border-radius:26px;background:radial-gradient(ellipse at 85% 0%,#1a2c4433,transparent 60%),linear-gradient(145deg,#0e1826,#090f19);padding:clamp(22px,4vw,42px);overflow:hidden}
+.crossroads-head{display:flex;justify-content:space-between;gap:18px;align-items:start;margin-bottom:28px}
+.crossroads-head h2{font-size:clamp(30px,4.2vw,52px);line-height:1.1;letter-spacing:-.055em;margin:9px 0 0}
+.crossroads-head h2 em{color:#d9ba7a;font-style:normal}
+.crossroads-edition{color:#7d90a7;letter-spacing:.14em;font-size:10px;white-space:nowrap;margin-top:5px}
+.crossroads-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:18px}
+.crossroads-question,.crossroads-reveal{padding:clamp(20px,3vw,31px);border-radius:20px;border:1px solid #2c3c50;background:#0d1623}
+.crossroads-overline{font-size:10px;letter-spacing:.15em;font-weight:800;color:#d9ba7a;margin-bottom:15px}
+.crossroads-question h3{font-size:clamp(24px,3.2vw,38px);letter-spacing:-.045em;line-height:1.22;margin:0 0 15px;color:#f7f8fa}
+.crossroads-question>p:not(.crossroads-overline):not(.crossroads-status){color:#aebac9;font-size:13px;line-height:1.7;margin-bottom:22px}
+.crossroads-choices{display:grid;gap:9px}
+.crossroads-choice{position:relative;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:8px;padding:17px 45px 17px 17px;border-radius:15px;border:1px solid #344456;background:#131f2f;color:#f7f8fa;transition:border-color .2s,background .2s}
+.crossroads-choice:hover,.crossroads-choice.selected{border-color:#d9ba7a;background:#19283b}
+.crossroads-choice-tag{color:#d9ba7a;font-size:9px;font-weight:800;letter-spacing:.13em}
+.crossroads-choice strong{font-size:15px;line-height:1.4}
+.crossroads-radio{position:absolute;right:17px;top:50%;transform:translateY(-50%);width:17px;height:17px;border:1.5px solid #64758a;border-radius:50%}
+.crossroads-choice.selected .crossroads-radio{border-color:#d9ba7a;background:#d9ba7a;box-shadow:inset 0 0 0 4px #19283b}
+.crossroads-status{font-size:11px;color:#94a4b8;line-height:1.6;margin:15px 0 0}
+.crossroads-reveal{display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 90% 0%,#20334d55,transparent 72%),#101b2b}
+.crossroads-reveal h3{font-size:clamp(22px,2.8vw,31px);line-height:1.25;letter-spacing:-.04em;margin:15px 0}
+.crossroads-reveal>p:not(.eyebrow){color:#b5c0cf;font-size:14px;line-height:1.8}
+.crossroads-reveal.revealed{border-color:#6b6858}
+.crossroads-reflection{margin-top:14px;padding-top:20px;border-top:1px solid #344254}
+.crossroads-reflection label{display:block;font-size:10px;font-weight:800;letter-spacing:.1em;color:#d9ba7a;margin-bottom:11px}
+.crossroads-reflection textarea{width:100%;resize:vertical;border-radius:12px;background:#0a121e;border:1px solid #354559;padding:12px;color:#f7f8fa;font-size:13px;line-height:1.5}
+.crossroads-discuss{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:12px;border:0;border-radius:12px;background:#d9ba7a;color:#09101a;font-size:11px;font-weight:800;letter-spacing:.07em;padding:14px 16px}
+.crossroads-discuss span{font-size:17px}
+@media(max-width:780px){.crossroads{padding:20px 15px;border-radius:21px;margin-bottom:18px}.crossroads-head{margin-bottom:20px}.crossroads-edition{display:none}.crossroads-layout{grid-template-columns:1fr;gap:10px}.crossroads-question,.crossroads-reveal{padding:21px 17px;border-radius:16px}.crossroads-question h3{font-size:27px}.crossroads-reveal h3{font-size:24px}.crossroads-choice{padding:15px 43px 15px 14px}}
