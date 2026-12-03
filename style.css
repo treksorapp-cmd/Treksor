@@ -567,3 +567,35 @@ body::after{background:radial-gradient(ellipse 42% 40% at 85% 15%,#182c4740,tran
 .community-simple .crossroads-reflection{max-width:680px}
 .community-simple .crossroads-discuss{max-width:320px;justify-content:center}
 @media(max-width:620px){.community-simple .crossroads{padding:15px;border-radius:18px}.community-simple .crossroads-head{margin-bottom:15px}.community-simple .crossroads-head h2{font-size:29px}.community-simple .crossroads-question,.community-simple .crossroads-reveal{padding:19px 16px;border-radius:14px}.community-simple .crossroads-question h3{font-size:25px}.community-simple .crossroads-choices{grid-template-columns:1fr;gap:8px}.community-simple .crossroads-choice{min-height:75px;padding:12px 37px 12px 14px;gap:5px}.community-simple .crossroads-choice strong{font-size:14px}.community-simple .crossroads-choice-tag{font-size:9px}.community-simple .crossroads-discuss{max-width:none}}
+
+/* COMMUNITY / HOME PALETTE ALIGNMENT V3 — same black, graphite and pale gold as The Method */
+body:has(.community-simple){background:#050910}
+.community-simple{background:#050910;color:#f7f8fa}
+.community-simple .community-intro{background:#050910;border-color:#1b2532}
+.community-simple .community-intro h1,.community-simple .community-intro h2{color:#f7f8fa}
+.community-simple .community-intro h1 em,.community-simple .community-intro h2 em{color:#d9ba7a}
+.community-simple .community-intro p:not(.eyebrow){color:#aeb7c4}
+.community-simple .crossroads{background:#080d14;border-color:#202a35;box-shadow:none}
+.community-simple .crossroads-question{background:#0b111a;border-color:#25303c}
+.community-simple .crossroads-reveal{background:#0b111a;border-color:#2b3745}
+.community-simple .crossroads-reveal.revealed{border-color:#55534b}
+.community-simple .crossroads-choice{background:#101821;border-color:#2c3641}
+.community-simple .crossroads-choice:hover,.community-simple .crossroads-choice.selected{background:#151d27;border-color:#d9ba7a}
+.community-simple .crossroads-choice.selected .crossroads-radio{box-shadow:inset 0 0 0 4px #151d27}
+.community-simple .crossroads-reflection textarea{background:#050910;border-color:#2d3845}
+.community-simple .forum-shell,.community-simple .forum-main{background:#050910;border-color:#202a35}
+.community-simple .forum-toolbar,.community-simple .feed-header{border-color:#26303c}
+.community-simple .forum-filters label{background:#0b111a;border-color:#2b3643}
+.community-simple .forum-filters label:focus-within{background:#101821;border-color:#d9ba7a;box-shadow:0 0 0 2px #d9ba7a16}
+.community-simple .search-input-wrap input{color:#f7f8fa}
+.community-simple .mobile-categories button{background:#0b111a;border-color:#2b3643;color:#aeb7c4}
+.community-simple .mobile-categories button.active{background:#d9ba7a;color:#0b111a;border-color:#d9ba7a}
+.community-simple .discussion-row{background:#0b111a;border-color:#27313d;box-shadow:none}
+.community-simple .discussion-row:hover{background:#101821;border-color:#5b6063}
+.community-simple .discussion-card-footer{border-color:#27313d}
+.community-simple .discussion-support{background:#121b28;border-color:#303b49;color:#d7dce4}
+.community-simple .discussion-support.active{background:#d9ba7a;border-color:#d9ba7a;color:#0b111a}
+.community-simple .join-band{background:#0b111a;border-color:#27313d}
+.community-simple .join-band h2{color:#f7f8fa}
+.community-simple .join-band p:not(.eyebrow){color:#aeb7c4}
+.community-simple .crossroads-status,.community-simple .discussion-meta{color:#9ca9b9}
