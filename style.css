@@ -162,3 +162,62 @@ body{background:var(--bg)}
 @media(max-width:900px){.community-intro{grid-template-columns:1fr;padding:45px 3% 25px;gap:22px}.community-intro-aside{display:none}.forum-shell{grid-template-columns:185px 1fr;gap:10px;padding:0 2% 30px}.forum-main{padding:19px}.forum-sidebar{padding:17px 9px}.trending-section{padding:10px 2% 28px}.app-download-hero{gap:15px;padding:45px 2%}.app-qr-mini{right:-10px}.app-value-strip{padding:0 2% 50px}}
 @media(max-width:780px){.site-header{height:72px}.main-nav{top:72px;background:#171416}.community-main{padding:0 3%}.forum-shell{display:block;padding:0 0 28px}.forum-sidebar{display:none}.forum-main{padding:19px}.mobile-categories{display:flex;overflow-x:auto;gap:7px;padding:16px 0 4px}.mobile-categories button{white-space:nowrap;padding:9px 13px}.trending-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.trending-section{padding:10px 0 26px}.principles{margin:5px 0 25px;grid-template-columns:1fr;padding:25px}.join-band{margin:0 0 35px}.app-download-hero{grid-template-columns:1fr;gap:10px}.app-landing-copy h1{font-size:clamp(42px,8vw,65px)}.app-landing-visual{min-height:515px}.app-qr-mini{right:7%}.app-value-strip{grid-template-columns:1fr 1fr}.app-bottom-cta{padding:30px;flex-direction:column;text-align:center}}
 @media(max-width:540px){.community-intro{padding:35px 1% 22px}.community-intro h1{font-size:clamp(36px,10vw,49px)}.community-intro>div>p:not(.eyebrow){font-size:13px}.trending-heading h2{font-size:28px}.trending-heading{gap:10px}.trending-grid{grid-template-columns:1fr;gap:8px}.trending-card{min-height:138px;padding:17px}.trending-card strong{font-size:17px}.forum-toolbar{gap:10px;align-items:start}.forum-toolbar h2{font-size:23px}.forum-toolbar .button{font-size:9px;padding:11px 12px}.forum-filters{grid-template-columns:1fr 1fr;gap:7px}.forum-filters .search-box{grid-column:1/-1}.forum-filters .sort-box{grid-column:auto}.discussion-row{padding:14px 12px;gap:10px}.discussion-title{font-size:15px}.discussion-meta{font-size:8px}.principle-grid{grid-template-columns:1fr 1fr;gap:12px}.principles h2{font-size:28px}.app-download-hero{padding:40px 1% 20px}.app-landing-copy h1{font-size:43px}.app-landing-copy>p{font-size:14px}.app-landing-visual{min-height:520px}.app-preview{width:250px;height:445px}.app-qr-mini{right:0;bottom:0}.app-value-strip{grid-template-columns:1fr;padding:0 1% 35px}.app-bottom-cta{margin:0 1% 40px}.app-hero-features{margin-top:32px}}
+
+/* Visual identity parity with the Treksor iOS app — midnight navy, warm pale gold */
+:root{--bg:#060a10;--panel:#0b1017;--panel2:#111720;--line:#343941;--gold:#d8b979;--cream:#f8f8f8;--muted:#b5b5b8}
+html{background:#060a10}
+body{background:#060a10;color:#f8f8f8}
+.site-header{background:#070a0ff5;border-bottom:1px solid #31333a;backdrop-filter:blur(18px)}
+.main-nav a{color:#b7b7bd}.main-nav a.active,.main-nav a:hover{color:#d8b979}
+.nav-login{background:#10151c;border:1px solid #56503e;color:#d8b979;border-radius:16px}
+.button-gold{background:#d8b979;color:#0a0c10;border:1px solid #d8b979}
+.button-ghost{background:#0c1018a8;border-color:#51545a}
+.hero-overlay,.page-shade{background:linear-gradient(90deg,#060a10f2 0%,#060a10be 45%,#060a1040 100%),linear-gradient(0deg,#060a10e8 0%,transparent 45%)}
+.hero-image,.page-photo{filter:brightness(.54) saturate(.56)}
+.hero-bottom{color:#b5b5b8}
+.feature-panel,.closing,.join-band{background-color:#080c12}
+.feature-image{background:linear-gradient(90deg,#060a10f2,#060a10b3 50%,#060a1055),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85') center/cover}
+.community-intro{background:linear-gradient(180deg,#0c111a 0%,#060a10 100%)}
+.community-intro-aside{background:#0d121a;border-color:#3a3d43;border-radius:22px}
+.community-intro-aside p{color:#f3f3f4}
+.trending-card{background:linear-gradient(150deg,#141a24,#0b1017 85%);border-color:#363b43;border-radius:20px}
+.trending-card:hover{border-color:#d8b979}
+.trending-card strong{color:#fafafa}
+.trending-topline,.trending-card-bottom span,.trending-link{color:#d8b979}
+.trending-empty{background:#0d121a;border-color:#363b43}
+.forum-sidebar,.forum-main{background:#0b1017;border:1px solid #343941;border-radius:22px}
+.category-item{color:#c7c7ca;border-radius:13px}
+.category-item.active,.category-item:hover{background:#1a202a;color:#d8b979;border-left-color:#d8b979}
+.category-item span{color:#9699a0}
+.forum-filters label{background:#101620;border-color:#343b46;border-radius:14px}
+.forum-filters label>span{color:#d8b979}
+.forum-filters input,.forum-filters select{color:#f8f8f8}
+.forum-filters input::placeholder{color:#9699a2}
+.forum-filters select option{background:#101620}
+.discussion-row{background:#0d131c;border:1px solid #333a44;border-radius:19px}
+.discussion-row:hover{border-color:#9d885c}
+.discussion-vote button{background:#151c25;border-color:#414956;color:#d8b979}
+.discussion-vote button.active{background:#d8b979;color:#060a10}
+.discussion-title{color:#f8f8f8}
+.discussion-meta,.discussion-actions{color:#a4a6ad}
+.discussion-excerpt{color:#b7b8be}
+.principles{background:#0b1017;border-color:#343941;border-radius:23px}
+.principle-grid article{border-top-color:#343941}
+.join-band{background:linear-gradient(145deg,#121923,#080c12 75%);border-color:#56503f;border-radius:25px}
+.modal-card{background:#0d121a;border:1px solid #50535a;border-radius:24px}
+.modal-card input,.modal-card textarea,.modal-card select{background:#070c13;border:1px solid #343b46;border-radius:14px}
+.modal-card .form-message{color:#d8b979}
+.app-download-hero{background:radial-gradient(ellipse at 80% 45%,#121b27 0%,#060a10 60%)}
+.app-landing-visual{background:radial-gradient(ellipse at center,#1c2734 0%,#0c111a 48%,transparent 75%)}
+.app-preview{background:radial-gradient(ellipse at 50% 12%,#1c2732,#070b11 70%);border-color:#2d343e;box-shadow:0 35px 85px #000b,inset 0 0 0 1px #53565b}
+.app-preview:before{background:#05080c}
+.app-preview-divider{background:#42454d}
+.app-preview-lines i{background:#252d39}
+.app-qr-mini{background:#101720;border:1px solid #4b4c4b;border-radius:20px}
+.app-value-strip>div,.app-grid article{background:#0d121a;border:1px solid #343941;border-radius:20px}
+.app-bottom-cta{background:linear-gradient(125deg,#111a25,#090e15);border:1px solid #515044;border-radius:24px}
+.app-hero-features{border-top-color:#343941}
+.app-hero-features span,.app-availability{color:#b7b7bd}
+.platform-pill{border-color:#555a60;color:#b7b7bd}
+.site-footer{background:#060a10;border-top-color:#343941}
+@media(max-width:780px){.main-nav{background:#0a1018;border-bottom-color:#343941}}
