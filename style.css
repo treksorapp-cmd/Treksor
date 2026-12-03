@@ -472,3 +472,6 @@ body::after{background:radial-gradient(ellipse 42% 40% at 85% 15%,#182c4740,tran
 .community-simple .join-band{padding:23px 20px;display:block;margin-bottom:35px}
 .community-simple .join-band .button{margin-top:17px;width:100%}
 }
+
+/* App preview: blend away the black square baked into the original logo asset, preserving gold emblem */
+.app-preview>img{mix-blend-mode:screen;background:transparent!important;box-shadow:none!important;border:0!important;filter:contrast(1.1) saturate(.96);}
