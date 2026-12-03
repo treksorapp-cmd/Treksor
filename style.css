@@ -671,3 +671,13 @@ body:has(.community-simple){background:#050910}
 .community-simple .crossroads-choice:hover{background:#131e2b}
 .community-simple .crossroads-status{margin-top:11px}
 @media(max-width:650px){.community-hub-nav{gap:6px;margin-bottom:15px}.community-hub-nav .hub-tab{min-height:88px;padding:12px 9px 15px;gap:6px}.community-hub-nav .hub-tab strong{font-size:12px}.community-hub-nav .hub-tab small{font-size:9px}.community-hub-nav .hub-tab-number{font-size:8px;letter-spacing:.04em}.community-hub-nav .hub-tab.active:after{left:9px;right:9px}.community-simple .community-intro h1{font-size:32px}}
+
+/* Weekly Perspectives Sunday recap */
+.community-simple .crossroads-recap{margin-top:22px;padding:23px;border:1px solid #3c3529;border-radius:15px;background:#111821}
+.community-simple .crossroads-recap[hidden]{display:none}
+.community-simple .crossroads-recap h3{font-size:clamp(22px,3vw,30px);line-height:1.2;color:#f7f8fa;letter-spacing:-.04em;margin:8px 0 12px}
+.community-simple .crossroads-recap p:not(.eyebrow){font-size:14px;line-height:1.6;color:#bac3cd;margin:8px 0}
+.community-simple .crossroads-recap #crossroads-recap-count{font-size:11px;color:#d9ba7a;letter-spacing:.04em}
+.community-simple .crossroads-recap-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:19px}
+.community-simple .crossroads-recap-actions button{min-height:42px;padding:10px 15px;border:1px solid #746344;border-radius:9px;color:#d9ba7a;background:#151d27;font-size:10px;letter-spacing:.06em;font-weight:750}
+.community-simple .crossroads-recap-actions button:first-child{background:#d9ba7a;color:#050910}
