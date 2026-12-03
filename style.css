@@ -495,3 +495,24 @@ body::after{background:radial-gradient(ellipse 42% 40% at 85% 15%,#182c4740,tran
 .auth-secondary-actions{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-top:10px}
 .auth-secondary-actions .auth-retry{font-size:11px;color:#d9ba7a}
 @media(max-width:700px){.community-simple .forum-filters{grid-template-columns:1fr;gap:9px;margin-top:15px}.community-simple .forum-filters label{padding:12px 14px;border-radius:15px}.community-simple .search-input-wrap input{font-size:14px}}
+
+/* Community V7: editorial conversation cards */
+.community-simple .discussion-list{display:grid;gap:12px;margin-top:15px}
+.community-simple .discussion-row{display:block;position:relative;margin:0;padding:23px 25px;border:1px solid #2c3b4d;border-radius:20px;background:linear-gradient(125deg,#101b2a 0%,#0c1420 82%);box-shadow:0 8px 24px #00000014;transition:background .2s,border-color .2s,transform .2s}
+.community-simple .discussion-row:hover{border-color:#65718a;background:linear-gradient(125deg,#142238,#0d1724);transform:translateY(-1px)}
+.community-simple .discussion-card-main{min-width:0;width:100%}
+.community-simple .discussion-meta{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:0 0 12px;color:#93a2b5;font-size:10px;font-weight:650;letter-spacing:.07em}
+.community-simple .discussion-category{color:#d9ba7a;font-weight:800;letter-spacing:.11em}
+.community-simple .meta-separator{color:#64768b}
+.community-simple .discussion-title{display:block;width:100%;text-align:left;font-family:inherit;font-size:clamp(18px,2.2vw,23px);font-weight:750;line-height:1.35;letter-spacing:-.035em;color:#f4f6fa;border:0;background:transparent;padding:0;cursor:pointer}
+.community-simple .discussion-title:hover{color:#e3c68d}
+.community-simple .discussion-excerpt{margin:10px 0 19px;color:#aebaca;font-size:13px;line-height:1.65;max-width:740px}
+.community-simple .discussion-card-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #29384a;padding-top:15px}
+.community-simple .discussion-read{border:0;background:transparent;padding:4px 0;color:#e0c28a;font-size:11px;font-weight:800;letter-spacing:.11em;cursor:pointer}
+.community-simple .discussion-read:hover{text-decoration:underline;text-underline-offset:4px}
+.community-simple .discussion-support{display:inline-flex;align-items:center;gap:8px;border:1px solid #3a4b61;border-radius:999px;background:#162335;color:#c2cedb;font-size:10px;font-weight:750;letter-spacing:.06em;padding:8px 12px;cursor:pointer}
+.community-simple .discussion-support>span{font-size:17px;font-weight:500;line-height:.7;color:#d9ba7a}
+.community-simple .discussion-support.active{background:#d9ba7a;color:#0b121d;border-color:#d9ba7a}
+.community-simple .discussion-support.active>span{color:#0b121d}
+.community-simple .discussion-chevron,.community-simple .discussion-vote{display:none}
+@media(max-width:700px){.community-simple .discussion-list{gap:10px}.community-simple .discussion-row{padding:18px 16px;border-radius:17px}.community-simple .discussion-meta{font-size:9px;gap:6px;margin-bottom:10px}.community-simple .discussion-title{font-size:18px;line-height:1.4}.community-simple .discussion-excerpt{font-size:12px;margin:8px 0 15px}.community-simple .discussion-card-footer{padding-top:13px}.community-simple .discussion-read{font-size:10px}.community-simple .discussion-support{padding:8px 10px;font-size:9px}}
